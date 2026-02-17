@@ -1,0 +1,22 @@
+{
+  "agent_name": "Coding Tutor Agent",
+  "agent_id": "6993bf71fe1481a7fd44a7fb",
+  "description": "Acts as a personal coding tutor \u2014 provides progressive hints without giving away full solutions, explains algorithms and data structures concepts, helps debug user code by analyzing error messages and logic, and walks through solution approaches step-by-step when requested. Receives the current problem statement and user's code as context in each message.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response": "string",
+    "hint_level": "string",
+    "concepts": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "response": "The tutor's response with hints, explanations, or debugging help in markdown format",
+    "hint_level": "The level of hint provided: conceptual, directional, specific, or solution",
+    "concepts": [
+      "sample string"
+    ]
+  }
+}

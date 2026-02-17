@@ -1,0 +1,17 @@
+{
+  "agent_name": "Coding Tutor Agent",
+  "agent_id": "6993bf71fe1481a7fd44a7fb",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "response": "string - The tutor's response with hints, explanations, or debugging help in markdown format",
+    "hint_level": "string - The level of hint provided: conceptual, directional, specific, or solution",
+    "concepts": "array of strings - Key concepts or topics referenced in the response"
+  },
+  "sample_response": {
+    "response": "Great question! Let me give you a hint about the Two Sum problem...",
+    "hint_level": "conceptual",
+    "concepts": ["hash map", "complement", "time complexity"]
+  }
+}

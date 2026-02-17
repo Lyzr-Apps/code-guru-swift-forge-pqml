@@ -1,0 +1,11 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "User Query", "nodeCategory": "input"},
+    {"id": "coding_tutor_agent", "type": "Agent", "label": "Coding Tutor Agent", "nodeCategory": "agent"},
+    {"id": "output_node", "type": "Output", "label": "Response", "nodeCategory": "end"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "coding_tutor_agent"},
+    {"source": "coding_tutor_agent", "target": "output_node"}
+  ]
+}
